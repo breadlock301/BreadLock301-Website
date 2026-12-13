@@ -88,7 +88,7 @@ function writePageContent() {
         }
     }
 
-    //console.log(pageContent);
+    console.log(pageContent);
 
     // Write the page to the HTML
     document.write( pageContent );
