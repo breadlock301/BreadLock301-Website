@@ -19,7 +19,7 @@ var safePages = [
     page = "home";
 }*/
 
-if (page != null && page.match("^[a-z0-9]*$") == null) { //Important safety guard if you're not gonna use "safe pages," since it'll help prevent people from sending stupids into an http request link.
+if (page != null && page.match("^[a-z0-9\_\/]*$") == null) { //Important safety guard if you're not gonna use "safe pages," since it'll help prevent people from sending stupids into an http request link.
     //I, uh, don't actually know how helpful this is, but. I hope it does its job good enough.
     page = "not_found";
 }
